@@ -1,1 +1,1 @@
-My first repo
+this is a git practical session.
